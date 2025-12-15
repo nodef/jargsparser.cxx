@@ -1,0 +1,22 @@
+{
+  "name": "jargsparser.cxx",
+  "version": "1.0.2",
+  "description": "A head-only arguments parser(argsparser) c++11 lib; Zhengqiao Wang (2022).",
+  "keywords": [
+    "c++",
+    "library",
+    "argsparser",
+    "command line",
+    "header only"
+  ],
+  "homepage": "https://github.com/nodef/jargsparser.cxx#readme",
+  "bugs": {
+    "url": "https://github.com/nodef/jargsparser.cxx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nodef/jargsparser.cxx.git"
+  },
+  "license": "MIT",
+  "main": "jargsparser.h"
+}
